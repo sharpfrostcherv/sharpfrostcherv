@@ -7,8 +7,8 @@
 <p align="center"> <a href="https://sheeparecountingme.atabook.org/" target="_blank"> ata</a>    </p>
 <p align="center">travis or ivan, no pref! please call me both or any. 16+</p> 
 <p align="center">c+h , please, heavy cudcomf . mentally unwell but im nice ^_^</p> 
-<p align="center">dont be afraid to cuddle with me even if im with someone, my friends dont mind! . fandom encouraged </p>
-<p align="center">! if u are non-sharing check my pronouns.cc for my kin & f/o list</p> 
+<p align="center">dont be afraid to cuddle with me even if im with someone, my friends dont mind! </p>
+<p align="center">! if u are non-sharing/doubles dni check my pronouns.cc for my kin & f/o list</p> 
 
 <br> 
 
@@ -38,7 +38,7 @@
 <p> <p align="center"> ᶻ 𝗓 𐰁 nominations </p>
 <p align="center"> pt's camryn on <a href="https://github.com/Ponytowns-rewards" target="_blank">@Ponytowns-rewards</a> & <a href="https://github.com/THE-TEMPIST" target="_blank">@THE-TEMPIST</a>  </p>
 <p align="center"> pt's ivan on <a href="https://github.com/piddlesjet" target="_blank">@piddlesjet</a> & <a href="https://github.com/knox-event" target="_blank">@Knox-Event</a>
-<p align="center"> pt's travis on <a href="https://github.com/daggerstruckmage" target="_blank">@daggerstruckmage</a>    </p>
+<p align="center"> pt's travis on <a href="https://github.com/daggerstruckmage" target="_blank">@daggerstruckmage</a> & <a href="https://github.com/bug-town" target="_blank">@bug-town</a>  </p>
 <p align="center"> pt's booker on <a href="https://github.com/pt-everypony" target="_blank">@pt-everypony</a>    </p>
 
 
