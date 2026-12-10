@@ -4,11 +4,10 @@
 <p align="center"> <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=3500&pause=600&color=6C0000&center=true&vCenter=true&width=435&height=22&lines=.+IT+HASNT+EVEN+BEGUN;IT+BEGINS;YOU+DIDNT+LISTEN;WHY+DIDNT+YOU+LISTEN%3F;YOU+COULD+HAVE+PREVENTED+THIS;YOU+ASKED+FOR+THIS;YOU+CANT+STOP+THIS;ITS+TOO+LATE;ITS+HAPPENING;ITS+OVER+." alt="Typing SVG" /></a> </p>
 
 <p align="center" > ﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌⊹﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌</p>
-<p align="center"> <a href="https://sheeparecountingme.atabook.org/" target="_blank"> ata</a>    </p>
-<p align="center">travis or ivan, no pref! please call me both or any. 16+</p> 
-<p align="center">c+h , please, heavy cudcomf . mentally unwell but im nice ^_^</p> 
-<p align="center">dont be afraid to cuddle with me even if im with someone, my friends dont mind! </p>
-<p align="center">! if u are non-sharing/doubles dni check my pronouns.cc for my kin & f/o list</p> 
+<p align="center">   
+                 <img  height="30" alt="fd0796fe" src="https://github.com/user-attachments/assets/d83e9417-7601-4c25-b155-b47fc18ed1ba" />   <a href="https://sheeparecountingme.atabook.org/" target="_blank"> sign ata</a>      to spread the word </p>
+<p align="center">c+h , please, heavy cudcomf . mentally unwell and doing terrible rn [10.12]</p> 
+<p align="center">feel free to cuddle with me even if im with someone, my friends dont mind! </p> 
 
 <br> 
 
@@ -28,6 +27,7 @@
   <details>
     <summary>dni ⸝⸝</summary>
     <p> <p align="center"> basic dni criteria logically, pro/darkshippers </p>
+   <p> <p align="center"> if you have my friends blocked </p>
    <p> <p align="center"> rustrav, camtrav, canon ivandrew shippers </p>
    <p> <p align="center"> bad things fans IWEC </p>
   </details>
@@ -42,7 +42,7 @@
 <p align="center"> pt's booker on <a href="https://github.com/pt-everypony" target="_blank">@pt-everypony</a>    </p>
 
 
-<p align="center">M, T, I, B</p>
+<p align="center"> zᶻ ૮˶- ﻌ -˶ა⌒)ᦱ </p>
 
 <p align="center" > ﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌⊹﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌</p>
 
