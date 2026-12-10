@@ -6,8 +6,8 @@
 <p align="center" > ﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌⊹﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌</p>
 <p align="center">   
                  <img  height="30" alt="fd0796fe" src="https://github.com/user-attachments/assets/d83e9417-7601-4c25-b155-b47fc18ed1ba" />   <a href="https://sheeparecountingme.atabook.org/" target="_blank"> sign ata</a>      to spread the word </p>
-<p align="center">16+ . dnf under 16</p>
-<p align="center">c+h , please, heavy cudcomf . mentally unwell and doing terrible rn [10.12]</p> 
+<p align="center"> 16+ . dnf under 16</p>
+<p align="center">c+h , please, heavy cudcomf . mentally unwell and doing terrible rn</p> 
 <p align="center">feel free to cuddle with me even if im with someone, my friends dont mind! </p> 
 
 <br> 
