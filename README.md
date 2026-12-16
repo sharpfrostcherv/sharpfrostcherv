@@ -36,7 +36,7 @@
     <p> <p align="center"> basic dni criteria logically, pro/darkshippers </p>
    <p> <p align="center"> if you have my friends blocked </p>
    <p> <p align="center"> rustrav, camtrav, canon ivandrew shippers </p>
-   <p> <p align="center"> bad things fans IWEC </p>
+   <p> <p align="center"> bad things fans IWEC , 4saken fans dniuf </p>
   </details>
 </div>
 
