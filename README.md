@@ -1,7 +1,7 @@
 
 <p align="center"> <a href="https://colormytree.me/2026/01M9GFVBP8WMKFQZFVY3PTMNK1" target="_blank"> color my tree !</a> </p>
 
-<p align="center"> <img width="3635" height="1669" alt="ece4f080-2e07-4187-8480-dfc43059b72d" src="https://github.com/user-attachments/assets/9aa28745-f5e9-48c9-9d2f-c2df85243d20" />
+<p align="center"> <img width="3707" height="2248" alt="ece4f080-2e07-4187-8480-dfc43059b72d" src="https://github.com/user-attachments/assets/30a33506-51db-4317-b020-458458ad4bc0" />
  </p>
 
 
@@ -12,7 +12,6 @@
 <p align="center" > ﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌⊹﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌</p>
 <p align="center">   
                  <img  height="30" alt="fd0796fe" src="https://github.com/user-attachments/assets/d83e9417-7601-4c25-b155-b47fc18ed1ba" />   <a href="https://sheeparecountingme.atabook.org/" target="_blank"> sign ata</a>      to spread the word </p>
-<p align="center"> 16+ . dnf under 16</p>
 <p align="center">c+h , please, heavy cudcomf . mentally unwell and doing terrible rn</p> 
 <p align="center">feel free to cuddle with me even if im with someone, my friends dont mind! </p> 
 
