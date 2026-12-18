@@ -37,6 +37,7 @@
    <p> <p align="center"> rustrav, camtrav, sheavin canon ivandrew, ivan x travis shippers</p>
    <p> <p align="center"> i dont wanna participate in talks abt tmirb ships in general, unless we r friends or u asked first</p>
    <p> <p align="center"> bad things fans IWEC , 4saken fans dniuf </p>
+   <p> <p align="center"> under 16 dnf </p>
   </details>
 </div>
 
