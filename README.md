@@ -58,6 +58,10 @@
 <p align="center"> <img width="300" height="300" alt="ece4f080-2e07-4187-8480-dfc43059b72d" src="https://github.com/user-attachments/assets/a3c9a926-ac7b-4b2c-b6ea-0fcece9d02ad" />
  </p>
 
+
+<a href="https://hits.sh/github.com/sharpfrostcherv/"><img alt="Hits" src="https://hits.sh/github.com/sharpfrostcherv.svg?label=bunnies&extraCount=1856&color=3f3a3a&labelColor=530606"/></a>
+ 
+
 <p align="center">  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=3500&pause=900&color=7B0000&center=true&lines=.+A+HALL+OF+1300+MIRRORS;CONSUMES+MY+DECOMPOSING+CONSCIOUS;AS+MY+GUILTS+AND+PLEASURES+;INUNDATE+MY+RIBS+." alt="Typing SVG" /></a>    </p>
 
 
