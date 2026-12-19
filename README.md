@@ -1,6 +1,9 @@
 
 <p align="center"> <a href="https://colormytree.me/2026/01M9GFVBP8WMKFQZFVY3PTMNK1" target="_blank"> color my tree !</a> </p>
 
+
+<p align="center"> <a href="https://hits.sh/github.com/sharpfrostcherv/"><img alt="Hits" src="https://hits.sh/github.com/sharpfrostcherv.svg?label=bunnies&extraCount=1856&color=3f3a3a&labelColor=530606"/></a> <p/>
+
 <p align="center"> <img width="3707" height="2248" alt="ece4f080-2e07-4187-8480-dfc43059b72d" src="https://github.com/user-attachments/assets/30a33506-51db-4317-b020-458458ad4bc0" />
  </p>
 
@@ -59,7 +62,6 @@
  </p>
 
 
-<a href="https://hits.sh/github.com/sharpfrostcherv/"><img alt="Hits" src="https://hits.sh/github.com/sharpfrostcherv.svg?label=bunnies&extraCount=1856&color=3f3a3a&labelColor=530606"/></a>
  
 
 <p align="center">  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=3500&pause=900&color=7B0000&center=true&lines=.+A+HALL+OF+1300+MIRRORS;CONSUMES+MY+DECOMPOSING+CONSCIOUS;AS+MY+GUILTS+AND+PLEASURES+;INUNDATE+MY+RIBS+." alt="Typing SVG" /></a>    </p>
