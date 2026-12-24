@@ -34,7 +34,7 @@
 
 <div align="center">
   <details>
-    <summary>dni READ IT ⸝⸝</summary>
+    <summary>dni ⸝⸝</summary>
     <p> <p align="center"> basic dni criteria, pro/darkshippers </p>
    <p> <p align="center"> if you have my friends blocked </p>
    <p> <p align="center"> rustrav, camtrav, sheavin canon ivandrew, ivan x travis shippers</p>
