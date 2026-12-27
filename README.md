@@ -35,7 +35,8 @@
 <div align="center">
   <details>
     <summary>dni ⸝⸝</summary>
-    <p> <p align="center"> basic dni criteria, pro/darkshippers </p>
+    <p> <p align="center"> basic dni criteria </p>
+   <p> <p align="center"> pro/darkshippers HEAVY DNI u make me feel extremely BAD PLEASE DNIDNI PLS  </p>
    <p> <p align="center"> if you have my friends blocked </p>
    <p> <p align="center"> rustrav, camtrav, sheavin canon ivandrew, ivan x travis shippers</p>
    <p> <p align="center"> i dont wanna participate in talks abt tmirb ships in general, unless we r friends or u asked first</p>
